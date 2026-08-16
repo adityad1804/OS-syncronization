@@ -1,0 +1,6 @@
+bin/
+*.o
+*.out
+.vscode/
+.idea/
+compile_commands.json
